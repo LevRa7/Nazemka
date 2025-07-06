@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="value_indicator" type="id" />
+    <item name="vertical_slider" type="id" />
+    <item name="slider_container" type="id" />
+    <item name="finger_indicator" type="id" />
+    <item name="ruler_marks" type="id" />
+    <item name="selected_mark_number" type="id" />
+</resources> 

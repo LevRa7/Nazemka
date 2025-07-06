@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+       xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:color="#475259" android:width="3dp"/>  <!-- Белый контур -->
+    <size android:width="100dp" android:height="100dp"/>  <!-- Размер круга -->
+</shape>

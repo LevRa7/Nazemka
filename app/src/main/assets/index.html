@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор Билетов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+    <div class="header-tabs">
+        <div class="tabs">
+            <button id="generateTicketButton" class="tab-button active">Генератор билетов</button>
+            <button id="savedTicketsButton" class="tab-button">Сохраненные билеты</button>
+        </div>
+    </div>
+
+    <div class="content-container">
+        <div class="form-container" id="generatorContainer">
+            <h2>Генератор Билетов</h2>
+            <form id="ticketForm">
+                <div class="form-group">
+                    <label for="from">От куда:</label>
+                    <input type="text" id="from" required autocomplete="off">
+                    <ul id="fromSuggestions" class="suggestions"></ul>
+                </div>
+                <div class="form-group">
+                    <label for="to">Куда:</label>
+                    <input type="text" id="to" required autocomplete="off">
+                    <ul id="toSuggestions" class="suggestions"></ul>
+                </div>
+                <div class="form-group">
+                    <label for="date">Дата:</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="price">Стоимость билета:</label>
+                    <input type="number" id="price" required placeholder="Введите стоимость проезда">
+                </div>
+                <div class="form-group train-type-group">
+                    <label>Тип поезда:</label>
+                    <div class="train-type-radio">
+                        <input type="radio" id="trainTypeStandard" name="trainType" value="standard" checked>
+                        <label for="trainTypeStandard">Обычный</label>
+                        <input type="radio" id="trainTypeLastochka" name="trainType" value="lastochka">
+                        <label for="trainTypeLastochka">Ласточка</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Готово</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="saved-tickets-container" id="savedTicketsContainer" style="display: none;">
+            <h2>Сохраненные Билеты</h2>
+            <ul id="savedTicketsList"></ul>
+        </div>
+    </div>
+</div>
+
+<script src="stations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

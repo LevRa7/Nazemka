@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Состояние по умолчанию -->
+    <item android:drawable="@drawable/countdown_circle" android:state_pressed="true" />
+    
+    <!-- Анимация пульсации -->
+    <transition
+        android:fromId="@+id/neon_normal"
+        android:toId="@+id/neon_pulse"
+        android:drawable="@drawable/bg_neon_info_bar_pulse" />
+        
+</animated-selector> 

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="update_bar_background">#4CAF50</color>
+    <color name="update_bar_downloading">#2196F3</color>
+    <color name="update_bar_error">#F44336</color>
+    <color name="save_active_green">#4CAF50</color>
+    <color name="info_bar_stroke_color">#4DFFFFFF</color>
+    <color name="log_text_color">#B3CCFFCC</color>
+
+    <!-- iOS-style colors -->
+    <color name="ios_dark_background">#B20D0D24</color>
+    <color name="ios_dark_surface">#C202211D</color>
+    <color name="ios_dark_primary">#0A84FF</color>
+    <color name="ios_dark_success">#32D74B</color>
+    <color name="ios_dark_error">#FF453A</color>
+    <color name="ios_dark_text">#FFFFFF</color>
+    <color name="ios_dark_text_secondary">#8E8E93</color>
+    <color name="ios_dark_text_primary">#FFFFFF</color>
+
+    <!-- Slider colors -->
+    <color name="slider_progress">#2196F3</color>
+    <color name="slider_thumb">#1976D2</color>
+    <color name="slider_track_color">#E0E0E0</color>
+    <color name="ruler_mark">#A31F2E3A</color>
+    <color name="selected_mark_background">#4CAF50</color>
+    <color name="material_dynamic_neutral10">#FF000000</color>
+    <color name="update_bar_progress">#DA033043</color> <!-- основной прогресс, темнее -->
+    <color name="update_bar_progress_bg">#26323232</color> <!-- фон прогресса, ещё темнее -->
+    
+    <!-- Неоновые цвета для info_bar -->
+    <color name="neon_cyan">#00FFFF</color>
+    <color name="neon_cyan_bright">#80FFFF</color>
+    <color name="neon_cyan_dim">#40FFFF</color>
+    <color name="neon_cyan_faint">#20FFFF</color>
+    <color name="neon_background_dark">#1A000033</color>
+    <color name="neon_background_medium">#33000066</color>
+    <color name="neon_background_bright">#40000066</color>
+    <color name="neon_background_pulse">#60000099</color>
+</resources>

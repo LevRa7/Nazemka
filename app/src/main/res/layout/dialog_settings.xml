@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#C9001316"
+    android:padding="20dp">
+
+    <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/quick_write_settings"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/ios_dark_text"
+            android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#5F020E1B"
+        android:padding="8dp">
+
+        <CheckBox
+            android:id="@+id/checkBoxShowQuickWriteWarning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/show_quick_write_warning"
+            android:textSize="16sp"
+            android:textColor="@color/ios_dark_text"
+            android:padding="12dp"
+            android:buttonTint="@color/ios_dark_primary"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#270B5B"
+            android:alpha="0.2"/>
+
+        <CheckBox
+            android:id="@+id/checkBoxAutoQuickWrite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/ios_dark_text"
+            android:padding="12dp"
+            android:buttonTint="@color/ios_dark_primary"
+            android:text="@string/enable_auto_quick_write_on_launch" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#270B5B"
+            android:alpha="0.2"/>
+
+        <CheckBox
+            android:id="@+id/checkBoxAutoWrite90minTariff"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/auto_write_90min_tariff"
+            android:textSize="16sp"
+            android:textColor="@color/ios_dark_text"
+            android:padding="12dp"
+            android:buttonTint="@color/ios_dark_primary"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/quick_write_description"
+        android:textSize="14sp"
+        android:textColor="@color/slider_track_color"
+        android:layout_marginTop="16dp"
+        android:lineSpacingExtra="4dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="?android:attr/listDivider" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_language"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+
+    <TextView
+        android:id="@+id/language_setting_value"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textColor="#9575CD"
+        android:paddingTop="4dp"
+        android:background="?android:attr/selectableItemBackground"/>
+
+</LinearLayout> 

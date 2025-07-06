@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">CardUnlocker</string>
+    <string name="title_activity_bilet">BiletActivity</string>
+    <string name="write_tag">Write</string>
+    <string name="settings">Settings</string>
+
+    <!-- activity_main.xml -->
+    <string name="live_log_reading_data">> Reading data...</string>
+    <string name="live_log_writing_sector">> Writing sector {sector}...</string>
+    <string name="live_log_success">> Success.</string>
+    <string name="hold_card_still">Hold the card still! Loss of connection will damage the card.</string>
+
+    <!-- info_bar.xml -->
+    <string name="cancel">Cancel</string>
+    <string name="uid_label">UID: %1$s</string>
+    <string name="balance_label">{balance} ₽</string>
+    <string name="info">Info</string>
+    <string name="save">Save</string>
+    <string name="test_write">Test Write</string>
+    <string name="balance_icon">Balance</string>
+    <string name="info_bar_info">Info bar settings</string>
+
+    <!-- dialog_nfc_disabled.xml -->
+    <string name="nfc_disabled">NFC is off</string>
+    <string name="enable_nfc_in_settings">Please enable NFC in settings.</string>
+
+    <!-- dialog_quick_write_warning.xml -->
+    <string name="warning">Warning!</string>
+    <string name="quick_write_warning">Quick write is performed without a wait timer. This can lead to card damage if the connection is lost.</string>
+    <string name="do_not_show_again">Don\'t show again</string>
+
+    <!-- dialog_settings.xml -->
+    <string name="quick_write_settings">Quick Write Settings</string>
+    <string name="show_quick_write_warning">Show quick write warning</string>
+    <string name="quick_write_from_main_screen">Quick write from the main screen</string>
+    <string name="quick_write_description">With quick write enabled, the card will be rewritten immediately upon presentation, without confirmation.</string>
+    <string name="settings_button">Settings</string>
+
+    <!-- Update and dialogs -->
+    <string name="ok">OK</string>
+    <string name="version_label">Version %1$s</string>
+    <string name="no_release_notes">No release notes</string>
+    <string name="write">Write</string>
+    <string name="performing_quick_write">Performing quick write...\nHold the card still!</string>
+    <string name="card_removed">Card has been removed.</string>
+    <string name="update_check_error">Update check error: %1$s</string>
+    <string name="permission_needed_for_update">Permission is required to install the update</string>
+    <string name="update_available_notification">Update {version} is available</string>
+    <string name="downloading_update">Downloading update...</string>
+    <string name="download_complete_notification">Download complete. Tap to install.</string>
+    <string name="download_failed_notification">Download failed.</string>
+    <string name="install">Install</string>
+    <string name="update_and_restart">Update and Restart</string>
+    <string name="unknown_error">Unknown error</string>
+
+    <!-- New strings for MainActivity -->
+    <string name="nfc_not_supported">NFC is not supported on this device.</string>
+    <string name="read_error">Read error</string>
+    <string name="download">Download</string>
+    <string name="write_error_occurred">An error occurred while writing to the card.</string>
+    <string name="card_write_success">Card successfully rewritten!</string>
+    <string name="card_write_error">Card write error!</string>
+    <string name="hold_card_still_damage_warning">Hold the card still!\nLosing connection will damage the card.</string>
+    <string name="connection_lost_during_prepare">Connection to the card was lost during preparation.</string>
+    <string name="card_removed_before_write">The card was removed before writing started.</string>
+    <string name="card_removed_during_prepare">The card was removed during preparation.</string>
+    <string name="update_available">Update available</string>
+    <string name="install_update">Install update</string>
+    <string name="download_error">Download error</string>
+    <string name="downloading_progress">Downloading... %1$d%%</string>
+    <string name="downloaded_progress">Downloaded %1$d%% (%2$s)</string>
+    <string name="app_update_title">App Update</string>
+    <string name="downloading_new_version">Downloading new version...</string>
+    <string name="downloaded_progress_simple">Downloaded %1$d%%</string>
+    <string name="download_error_message">Error while downloading update: %1$s</string>
+    <string name="update_file_not_found">Update file not found</string>
+    <string name="install_error_message">Error during installation: %1$s</string>
+    <string name="cancel_save_title">Cancel Save</string>
+    <string name="cancel_save_message">Are you sure you want to cancel restoring sector 12? The data will be lost.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Language Settings -->
+    <string name="settings_language">Language</string>
+    <string name="settings_language_dialog_title">Select Language</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Russian</string>
+    <string name="language_system_default">System Default</string>
+    <string name="enable_auto_quick_write_on_launch">Enable auto quick write on launch</string>
+
+    <!-- Test Functions -->
+    <string name="test_functions">Test Functions</string>
+    <string name="test_functions_description">Enable test functions for development and debugging</string>
+    <string name="auto_write_90min_tariff">Auto write 90min tariff</string>
+    <string name="auto_write_90min_tariff_description">When enabled, writes 90min tariff instead of regular data</string>
+    <string name="tariff_90min_enabled">90min tariff enabled</string>
+    <string name="test_write_sector_4">Test Write Sector 4</string>
+    <string name="test_write_sector_4_description">Write test data to sector 4 blocks</string>
+    <string name="test_write_success">Test write completed successfully</string>
+    <string name="test_write_failed">Test write failed</string>
+    <string name="test_write_no_tag">No tag detected</string>
+    <string name="test_write_mifare_error">Failed to get MifareClassic</string>
+    <string name="test_write_auth_error">Failed to authenticate sector 4 with dump keys</string>
+
+    <!-- Card Registration -->
+    <string name="card_registration_title">Card Registration</string>
+    <string name="card_registration_description">Place an empty card near the phone to register it in the system</string>
+    <string name="waiting_for_card">Waiting for card...</string>
+    <string name="card_detected">Card detected</string>
+    <string name="register_card">Register card</string>
+    <string name="no_card_detected">No card detected</string>
+    <string name="card_registered_success">Card successfully registered!</string>
+    <string name="registration_error">Card registration error</string>
+    <string name="telegram_open_error">Error opening Telegram</string>
+    <string name="write_to_card">Write to card</string>
+    <string name="finish_registration">Complete registration</string>
+    <string name="registration_complete">Registration complete!</string>
+    <string name="follow_telegram_instructions">Go to Telegram to complete registration.</string>
+    <string name="attach_card_to_write">Attach card to write</string>
+
+    <!-- Slider Dialog -->
+    <string name="select_trips_count">Select number of trips</string>
+    <string name="write_trips">Write</string>
+
+    <!-- Update Welcome Message -->
+    <string name="welcome_message_title">Welcome to the new version!</string>
+    <string name="welcome_message_ok">OK</string>
+    <string name="todo">TODO</string>
+    <string name="_90">90</string>
+</resources>

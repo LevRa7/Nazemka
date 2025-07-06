@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/infoBarContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:background="@drawable/bg_update_bar_border"
+                                                   android:backgroundTint="#3B0D403D"
+    android:elevation="12dp"
+    android:layout_marginBottom="16dp"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:padding="16dp">
+
+    <!-- Balance -->
+    <ImageView
+        android:id="@+id/balanceIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/bg_neon_info_bar_pulse"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:tint="#A9146109" />
+
+    <TextView
+        android:id="@+id/infoBarBalance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:textColor="#3AFFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:shadowColor="#000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2"
+        app:layout_constraintStart_toEndOf="@id/balanceIcon"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:text="@string/balance_label" />
+
+    <!-- UID -->
+    <TextView
+        android:id="@+id/infoBarUid"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:gravity="center"
+        android:textColor="#3AFFFFFF"
+        android:textSize="14sp"
+        android:shadowColor="#000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="1"
+        app:layout_constraintEnd_toStartOf="@+id/actionsContainer"
+        app:layout_constraintStart_toEndOf="@+id/infoBarBalance"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:text="@string/uid_label" />
+
+    <Button
+            android:id="@+id/infoBarCancelButton"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/info_bar_button_background"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="@string/cancel"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/infoBarBalance"
+            app:layout_constraintEnd_toStartOf="@+id/actionsContainer"
+            tools:visibility="gone"/>
+
+
+    <!-- Action Buttons -->
+    <LinearLayout
+            android:id="@+id/actionsContainer"
+
+            android:layout_width="89dp"
+            android:layout_height="57dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" android:backgroundTint="#2C3773"
+            android:layout_marginEnd="4dp" app:layout_constraintVertical_bias="0.0">
+
+
+        <FrameLayout
+                android:id="@+id/saveButtonContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+            <ImageButton
+                    android:id="@+id/saveButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minWidth="48dp"
+                    android:minHeight="48dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:padding="8dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_save"
+                    app:tint="@color/ios_dark_text_secondary"
+                    android:contentDescription="@string/save"/>
+            <TextView
+                    android:id="@+id/saveTimerText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="24dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:background="#A1000000"
+                    android:paddingLeft="3dp"
+                    android:paddingRight="3dp"
+                    android:textColor="#FB8DA8A5"
+                    android:textSize="11sp"
+                    tools:text="4:59"
+                    android:translationY="6dp"
+                    android:visibility="gone"
+                    tools:visibility="visible" tools:ignore="VisualLintBounds"
+            />
+        </FrameLayout>
+        <ImageButton
+                android:id="@+id/infoBarSettingsButton"
+                android:layout_width="wrap_content"
+                android:layout_height="27dp"
+                android:minWidth="48dp"
+                android:visibility="visible"
+                android:minHeight="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_settings"
+                android:contentDescription="@string/settings_button"
+                android:padding="8dp"
+                android:layout_marginStart="8dp"
+                app:tint="@color/ios_dark_text_secondary" tools:ignore="TouchTargetSizeCheck"/>
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

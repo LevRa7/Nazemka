@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/ios_dark_surface"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/nfc_disabled"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/ios_dark_text"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/ios_dark_background"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/enable_nfc_in_settings"
+            android:textSize="16sp"
+            android:textColor="@color/ios_dark_text_secondary"
+            android:lineSpacingExtra="4dp"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+
+</LinearLayout> 
